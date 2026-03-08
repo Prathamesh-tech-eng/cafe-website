@@ -652,7 +652,7 @@ button {
   border-radius: 5px;
 }
 
-/* Hero visual (right side) */
+/* Hero visual (right side) — three-cup arrangement */
 .hero__visual {
   flex: 1;
   display: flex;
@@ -660,30 +660,70 @@ button {
   justify-content: center;
   position: relative;
   max-width: 520px;
+  min-height: 540px;
 }
 
 .hero__cup-img {
-  width: 100%;
-  max-width: 460px;
-  filter: drop-shadow(var(--shadow-hero-cup));
+  position: absolute;
+  filter: drop-shadow(0 18px 36px rgba(44, 24, 16, 0.35));
+  transition: transform 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
   opacity: 0;
-  animation: fadeInRight 0.9s ease 0.4s forwards;
-  transition: transform 0.6s ease;
 }
 
-.hero__cup-img:hover {
-  transform: scale(1.03) rotate(-1deg);
+/* Small pink cup — upper left, tilted back */
+.hero__cup--small {
+  width: 185px;
+  top: 50px;
+  left: 170px;
+  transform: rotate(-12deg);
+  z-index: 2;
+  animation: fadeInLeft 0.8s ease 0.3s forwards;
 }
 
-/* Decorative circle behind cup */
+.hero__cup--small:hover {
+  transform: rotate(-8deg) scale(1.06) translateY(-6px);
+}
+
+/* Main orange cup — upper right, dominant, overlaps pink cup */
+.hero__cup--main {
+  width: 275px;
+  top: -15px;
+  right: 15px;
+  transform: rotate(4deg);
+  z-index: 3;
+  animation: fadeInRight 0.9s ease 0.5s forwards;
+}
+
+.hero__cup--main:hover {
+  transform: rotate(1deg) scale(1.05) translateY(-8px);
+}
+
+/* Tall beige cup — bottom center-left, behind both top cups */
+.hero__cup--front {
+  width: 255px;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-65%) rotate(-3deg);
+  z-index: 1;
+  animation: fadeInUp 0.9s ease 0.7s forwards;
+}
+
+.hero__cup--front:hover {
+  transform: translateX(-65%) rotate(0deg) scale(1.05) translateY(-6px);
+}
+
+/* Decorative circle behind cups */
 .hero__visual::before {
   content: '';
   position: absolute;
-  width: 380px;
-  height: 380px;
+  width: 400px;
+  height: 400px;
   border-radius: 50%;
   border: 2px dashed rgba(44, 24, 16, 0.1);
   animation: rotate 60s linear infinite;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
 }
 
 /* Floating coffee beans */
@@ -1498,6 +1538,19 @@ button {
   }
   .hero__visual {
     max-width: 400px;
+    min-height: 420px;
+  }
+  .hero__cup--small {
+    width: 145px;
+  }
+  .hero__cup--main {
+    width: 215px;
+    top: -10px;
+    right: -80px;
+  }
+  .hero__cup--front {
+    width: 200px;
+    bottom: -5px;
   }
   .hero__visual::before {
     width: 300px;
@@ -1567,12 +1620,28 @@ button {
     justify-content: center;
   }
   .hero__visual {
-    max-width: 280px;
+    max-width: 300px;
+    min-height: 320px;
     margin-top: var(--space-lg);
   }
+  .hero__cup--small {
+    width: 108px;
+    top: 8px;
+    left: 3px;
+  }
+  .hero__cup--main {
+    width: 160px;
+    top: -8px;
+    right: 8px;
+  }
+  .hero__cup--front {
+    width: 148px;
+    bottom: -15px;
+    transform: translateX(-65%) rotate(-3deg);
+  }
   .hero__visual::before {
-    width: 240px;
-    height: 240px;
+    width: 220px;
+    height: 220px;
   }
   .hero__bean {
     display: none;
