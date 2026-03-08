@@ -1,0 +1,1795 @@
+/* Rectangle 1 */
+
+position: absolute;
+width: 1372px;
+height: 320px;
+
+background: #FFFFFF;
+
+
+/* CARD */
+
+position: relative;
+width: 370px;
+height: 370px;
+
+
+
+/* Rectangle 19 */
+
+position: absolute;
+width: 370px;
+height: 370px;
+left: 0px;
+top: 0px;
+
+background: rgba(255, 255, 255, 0.4);
+border-radius: 12px;
+
+
+/* Rectangle 20 */
+
+position: absolute;
+width: 320px;
+height: 320px;
+left: 25px;
+top: 25px;
+
+background: #FFFFFF;
+border-radius: 12px;
+
+
+/* Rectangle 21 */
+
+position: absolute;
+width: 270px;
+height: 156px;
+left: 50px;
+top: 44px;
+
+background: #D9D9D9;
+border-radius: 12px;
+
+
+/* CHOCO COFFEE */
+
+position: absolute;
+width: 270px;
+height: 38px;
+left: 50px;
+top: 212px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 29px;
+display: flex;
+align-items: center;
+text-align: center;
+
+color: #000000;
+
+
+
+/* BTN */
+
+position: absolute;
+width: 270px;
+height: 56px;
+left: 50px;
+top: 262px;
+
+
+
+/* CARD BTN */
+
+position: absolute;
+width: 270px;
+height: 56px;
+left: 0px;
+top: 0px;
+
+
+
+/* Rectangle 22 */
+
+position: absolute;
+width: 270px;
+height: 56px;
+left: 0px;
+top: 0px;
+
+background: #000000;
+border-radius: 12px;
+
+
+/* ADD TO CART */
+
+position: absolute;
+width: 270px;
+height: 55px;
+left: 0px;
+top: 1px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 29px;
+display: flex;
+align-items: center;
+text-align: center;
+
+color: #FFFFFF;
+
+
+
+/* BTN */
+
+position: relative;
+width: 270px;
+height: 56px;
+
+
+
+/* CARD BTN */
+
+position: absolute;
+width: 270px;
+height: 56px;
+left: 0px;
+top: 0px;
+
+
+
+/* Rectangle 22 */
+
+position: absolute;
+width: 270px;
+height: 56px;
+left: 0px;
+top: 0px;
+
+background: #000000;
+border-radius: 12px;
+
+
+/* ADD TO CART */
+
+position: absolute;
+width: 270px;
+height: 55px;
+left: 0px;
+top: 1px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 29px;
+display: flex;
+align-items: center;
+text-align: center;
+
+color: #FFFFFF;
+
+
+
+/* CART BUTTON */
+
+position: relative;
+width: 269px;
+height: 70px;
+
+
+
+/* CART BUTTON */
+
+position: absolute;
+width: 269px;
+height: 70px;
+left: 0px;
+top: 0px;
+
+
+
+/* Rectangle 10 */
+
+position: absolute;
+width: 269px;
+height: 70px;
+left: 0px;
+top: 0px;
+
+/* coffee color */
+background: #2F2105;
+border-radius: 50px;
+
+
+/* ADD TO CART */
+
+position: absolute;
+width: 152px;
+height: 23px;
+left: 58px;
+top: 24px;
+
+font-family: 'IM FELL Double Pica';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 23px;
+/* identical to box height */
+display: flex;
+align-items: center;
+text-align: center;
+letter-spacing: 0.135em;
+
+/* primary color */
+color: #FF902B;
+
+
+
+/* cup logo */
+
+position: relative;
+width: 70px;
+height: 70px;
+
+
+
+/* navbar */
+
+position: relative;
+width: 1165px;
+height: 70px;
+
+
+
+/* cup group */
+
+position: absolute;
+width: 60.06px;
+height: 37px;
+left: 0px;
+top: 16px;
+
+
+
+/* Ellipse 2 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 54.68px;
+height: 17.23px;
+left: 0px;
+top: 35.77px;
+
+border: 1px solid #000000;
+
+
+/* Line 1 */
+
+position: absolute;
+width: 44.96px;
+height: 26.79px;
+left: 4.86px;
+top: 19.19px;
+
+border: 1px solid #000000;
+border-radius: 44px;
+
+
+/* Line 2 */
+
+position: absolute;
+width: 15.19px;
+height: 11.23px;
+left: 45.32px;
+top: 18.85px;
+
+border: 1px solid #000000;
+transform: matrix(-0.26, 0.96, -0.96, -0.29, 0, 0);
+
+
+/* Ellipse 3 */
+
+position: absolute;
+width: 40.1px;
+height: 25.52px;
+left: 7.29px;
+top: 16px;
+
+/* primary color */
+background: #FF902B;
+
+
+/* Sweet Cafe */
+
+position: absolute;
+width: 171px;
+height: 70px;
+left: 96px;
+top: 0px;
+
+font-family: 'IM FELL Great Primer SC';
+font-style: normal;
+font-weight: 400;
+font-size: 32px;
+line-height: 39px;
+display: flex;
+align-items: center;
+text-align: center;
+letter-spacing: 0.095em;
+
+color: #000000;
+
+
+
+/* About Us */
+
+position: absolute;
+width: 130px;
+height: 70px;
+left: 368px;
+top: 0px;
+
+font-family: 'IM FELL Great Primer SC';
+font-style: normal;
+font-weight: 400;
+font-size: 32px;
+line-height: 39px;
+display: flex;
+align-items: center;
+letter-spacing: 0.04em;
+
+color: #000000;
+
+
+
+/* Product */
+
+position: absolute;
+width: 131px;
+height: 70px;
+left: 529px;
+top: 0px;
+
+font-family: 'IM FELL Great Primer SC';
+font-style: normal;
+font-weight: 400;
+font-size: 32px;
+line-height: 39px;
+display: flex;
+align-items: center;
+letter-spacing: 0.04em;
+
+color: #000000;
+
+
+
+/* Delivery */
+
+position: absolute;
+width: 131px;
+height: 70px;
+left: 690px;
+top: 0px;
+
+font-family: 'IM FELL Great Primer SC';
+font-style: normal;
+font-weight: 400;
+font-size: 32px;
+line-height: 39px;
+display: flex;
+align-items: center;
+letter-spacing: 0.04em;
+
+color: #000000;
+
+
+
+/* icons_cart */
+
+position: absolute;
+width: 32px;
+height: 32px;
+left: 1133px;
+top: 19px;
+
+
+
+/* Group */
+
+position: absolute;
+left: 8.33%;
+right: 13.38%;
+top: 12.5%;
+bottom: 12.5%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 20.83%;
+right: 13.38%;
+top: 29.17%;
+bottom: 29.17%;
+
+border: 2px solid #1D1D1D;
+
+
+/* Vector */
+
+position: absolute;
+left: 8.33%;
+right: 25%;
+top: 12.5%;
+bottom: 12.5%;
+
+border: 2px solid #1D1D1D;
+
+
+/* Ellipse 4 */
+
+box-sizing: border-box;
+
+position: absolute;
+left: 68.75%;
+right: 0%;
+top: 12.5%;
+bottom: 56.25%;
+
+/* Primary */
+background: #FF912B;
+border: 1px solid #FFFFFF;
+
+
+/* search_bar */
+
+position: absolute;
+width: 201.38px;
+height: 40px;
+left: 894px;
+top: 15px;
+
+filter: drop-shadow(6px 2px 24px rgba(0, 0, 0, 0.13));
+
+
+/* Rectangle 1 */
+
+position: absolute;
+width: 201.38px;
+height: 40px;
+left: 894px;
+top: 15px;
+
+background: #FFFFFF;
+border-radius: 35px;
+
+
+/* akar-icons:search */
+
+position: absolute;
+width: 21.77px;
+height: 24px;
+left: 904.89px;
+top: 23px;
+
+border-radius: 35px;
+
+
+/* Vector */
+
+position: absolute;
+left: 8.33%;
+right: 12.5%;
+top: 8.33%;
+bottom: 12.5%;
+
+border: 2px solid #1D1D1D;
+
+
+/* Cappuccino */
+
+position: absolute;
+width: 83.57px;
+height: 15px;
+left: 941.32px;
+top: 28px;
+
+font-family: 'IM FELL Double Pica';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 15px;
+/* identical to box height */
+display: flex;
+align-items: center;
+
+color: #929292;
+
+
+
+/* cup logo */
+
+position: relative;
+width: 70px;
+height: 70px;
+
+
+
+/* cup group */
+
+position: absolute;
+width: 60.06px;
+height: 37px;
+left: 5px;
+top: 16px;
+
+
+
+/* Ellipse 2 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 54.68px;
+height: 17.23px;
+left: 5px;
+top: 35.77px;
+
+border: 1px solid #000000;
+
+
+/* Line 1 */
+
+position: absolute;
+width: 44.96px;
+height: 26.79px;
+left: 9.86px;
+top: 19.19px;
+
+border: 1px solid #000000;
+border-radius: 44px;
+
+
+/* Line 2 */
+
+position: absolute;
+width: 15.19px;
+height: 11.23px;
+left: 50.32px;
+top: 18.85px;
+
+border: 1px solid #000000;
+transform: matrix(-0.26, 0.96, -0.96, -0.29, 0, 0);
+
+
+/* Ellipse 3 */
+
+position: absolute;
+width: 40.1px;
+height: 25.52px;
+left: 12.29px;
+top: 16px;
+
+/* primary color */
+background: #FF902B;
+
+
+/* Frame 2 */
+
+position: relative;
+width: 241px;
+height: 330px;
+
+background: rgba(255, 255, 255, 0.4);
+border-radius: 13px;
+
+
+/* Rectangle 26 */
+
+position: absolute;
+width: 197px;
+height: 273px;
+left: 22px;
+top: 32px;
+
+background: url(.jpg), #D9D9D9;
+border-radius: 13px;
+
+
+/* Rectangle 28 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 201px;
+height: 106px;
+left: 100px;
+top: 199px;
+
+background: #D9D9D9;
+
+
+/* Misty */
+
+position: absolute;
+width: 201px;
+height: 39px;
+left: 100px;
+top: 200px;
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 500;
+font-size: 18px;
+line-height: 27px;
+letter-spacing: 0.04em;
+
+color: #000000;
+
+
+
+/* The coffe show was ausome. */
+
+position: absolute;
+width: 201px;
+height: 66px;
+left: 100px;
+top: 239px;
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 500;
+font-size: 18px;
+line-height: 27px;
+letter-spacing: 0.04em;
+
+color: #000000;
+
+
+
+/* Paper Cup Mockup with Sleeves */
+
+position: relative;
+width: 337.5px;
+height: 405px;
+
+
+
+/* shadow */
+
+position: absolute;
+width: 337.5px;
+height: 405px;
+left: 0px;
+top: 0px;
+
+background: url(.png);
+opacity: 0.7;
+
+
+/* main */
+
+position: absolute;
+width: 198px;
+height: 271px;
+left: 5.5px;
+top: 5px;
+
+background: url(.png);
+
+
+/* Cup */
+
+position: absolute;
+width: 182.5px;
+height: 235.5px;
+left: 12px;
+top: 40.5px;
+
+background: url(.png);
+mix-blend-mode: normal;
+
+
+/* main */
+
+position: absolute;
+width: 198px;
+height: 271px;
+left: 5.5px;
+top: 5px;
+
+background: url(.png);
+
+
+/* Craft Holder */
+
+position: absolute;
+width: 181px;
+height: 133px;
+left: 14.5px;
+top: 89.5px;
+
+background: url(.png);
+mix-blend-mode: normal;
+
+
+/* Cup */
+
+position: relative;
+width: 650px;
+height: 500px;
+
+/* primary color */
+background: #FF902B;
+
+
+/* main */
+
+position: absolute;
+width: 255px;
+height: 395px;
+left: 197px;
+top: 38px;
+
+background: url(.png);
+
+
+/* Craft Holder */
+
+position: relative;
+width: 700px;
+height: 300px;
+
+background: linear-gradient(90deg, #D8B37E 0%, #AB6B2E 100%);
+
+
+/* Sweet Cafe */
+
+position: absolute;
+width: 419px;
+height: 70px;
+left: 140px;
+top: 150px;
+
+font-family: 'IM FELL Great Primer SC';
+font-style: normal;
+font-weight: 400;
+font-size: 48px;
+line-height: 59px;
+display: flex;
+align-items: center;
+text-align: center;
+letter-spacing: 0.095em;
+
+color: #000000;
+
+
+
+/* cup group */
+
+position: absolute;
+width: 60.06px;
+height: 37px;
+left: 319px;
+top: 78px;
+
+
+
+/* Ellipse 2 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 54.68px;
+height: 17.23px;
+left: 319px;
+top: 97.77px;
+
+border: 1px solid #000000;
+
+
+/* Line 1 */
+
+position: absolute;
+width: 44.96px;
+height: 26.79px;
+left: 323.86px;
+top: 81.19px;
+
+border: 1px solid #000000;
+border-radius: 44px;
+
+
+/* Line 2 */
+
+position: absolute;
+width: 15.19px;
+height: 11.23px;
+left: 364.32px;
+top: 80.85px;
+
+border: 1px solid #000000;
+transform: matrix(-0.26, 0.96, -0.96, -0.29, 0, 0);
+
+
+/* Ellipse 3 */
+
+position: absolute;
+width: 40.1px;
+height: 25.52px;
+left: 326.29px;
+top: 78px;
+
+/* primary color */
+background: #FF902B;
+
+
+/* Paper Cup Mockup with Sleeves */
+
+position: relative;
+width: 337.5px;
+height: 405px;
+
+
+
+/* shadow */
+
+position: absolute;
+width: 337.5px;
+height: 405px;
+left: 0px;
+top: 0px;
+
+background: url(.png);
+opacity: 0.7;
+
+
+/* main */
+
+position: absolute;
+width: 198px;
+height: 271px;
+left: 5.5px;
+top: 5px;
+
+background: url(.png);
+
+
+/* Cup */
+
+position: absolute;
+width: 182.5px;
+height: 235.5px;
+left: 12px;
+top: 40.5px;
+
+background: url(.png);
+mix-blend-mode: normal;
+
+
+/* Craft Holder */
+
+position: absolute;
+width: 181px;
+height: 133px;
+left: 14.5px;
+top: 89.5px;
+
+background: url(.png);
+mix-blend-mode: normal;
+
+
+/* Cup */
+
+position: relative;
+width: 650px;
+height: 500px;
+
+background: #F5A4A4;
+
+
+/* unsplash:gQyTxSrctvw */
+
+position: absolute;
+width: 443px;
+height: 200px;
+left: -26.35px;
+top: 109.04px;
+
+background: url(.png);
+transform: matrix(-1, 0, 0, 1, 0, 0);
+
+
+/* unsplash:gQyTxSrctvw */
+
+position: absolute;
+width: 443px;
+height: 200px;
+left: -26px;
+top: 263px;
+
+background: url(.png);
+transform: matrix(-1, 0, 0, 1, 0, 0);
+
+
+/* unsplash:gQyTxSrctvw */
+
+position: absolute;
+width: 443px;
+height: 200px;
+left: 252px;
+top: 189px;
+
+background: url(.png);
+transform: matrix(0.93, 0.37, 0.37, -0.93, 0, 0);
+
+
+/* unsplash:gQyTxSrctvw */
+
+position: absolute;
+width: 443px;
+height: 200px;
+left: 300.65px;
+top: 9.04px;
+
+background: url(.png);
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Craft Holder */
+
+position: relative;
+width: 700px;
+height: 300px;
+
+/* BRAND LINEAR BACKGROUND */
+background: linear-gradient(90deg, #D8B37E 0%, #AB6B2E 100%);
+
+
+/* Sweet Cafe */
+
+position: absolute;
+width: 419px;
+height: 70px;
+left: 139.65px;
+top: 151.04px;
+
+font-family: 'IM FELL Great Primer SC';
+font-style: normal;
+font-weight: 400;
+font-size: 48px;
+line-height: 59px;
+display: flex;
+align-items: center;
+text-align: center;
+letter-spacing: 0.095em;
+
+color: #000000;
+
+
+
+/* cup group */
+
+position: absolute;
+width: 60.06px;
+height: 37px;
+left: 318.65px;
+top: 79.04px;
+
+
+
+/* Ellipse 2 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 54.68px;
+height: 17.23px;
+left: 318.65px;
+top: 98.8px;
+
+border: 1px solid #000000;
+
+
+/* Line 1 */
+
+position: absolute;
+width: 44.96px;
+height: 26.79px;
+left: 323.51px;
+top: 82.22px;
+
+border: 1px solid #000000;
+border-radius: 44px;
+
+
+/* Line 2 */
+
+position: absolute;
+width: 15.19px;
+height: 11.23px;
+left: 363.97px;
+top: 81.89px;
+
+border: 1px solid #000000;
+transform: matrix(-0.26, 0.96, -0.96, -0.29, 0, 0);
+
+
+/* Ellipse 3 */
+
+position: absolute;
+width: 40.1px;
+height: 25.52px;
+left: 325.95px;
+top: 79.04px;
+
+/* primary color */
+background: #FF902B;
+
+
+/* bg_img_hero */
+
+position: absolute;
+width: 635px;
+height: 394px;
+
+background: url(.png);
+
+
+/* Paper Cup Mockup */
+
+position: relative;
+width: 579.5px;
+height: 835px;
+
+
+
+/* shadow */
+
+position: absolute;
+width: 579.5px;
+height: 835px;
+left: 0px;
+top: 0px;
+
+background: url(.png);
+opacity: 0.7;
+
+
+/* main */
+
+position: absolute;
+width: 391px;
+height: 606.5px;
+left: 2px;
+top: 1px;
+
+background: url(.png);
+
+
+/* Cup Design */
+
+position: absolute;
+width: 369.25px;
+height: 589px;
+left: 11px;
+top: 19px;
+
+background: url(.png);
+mix-blend-mode: normal;
+
+
+/* Cup Color */
+
+position: absolute;
+width: 394px;
+height: 28px;
+left: -1px;
+top: -1.5px;
+
+background: url(.png);
+mix-blend-mode: normal;
+
+
+/* Cup Design */
+
+position: relative;
+width: 1060px;
+height: 1000px;
+
+background: #D8B37E;
+
+
+/* unsplash:6GDW9BVdmkw */
+
+position: absolute;
+width: 960px;
+height: 636px;
+left: -143px;
+top: 227px;
+
+background: url(.png);
+transform: rotate(167deg);
+
+
+/* Sweet Cafe */
+
+position: absolute;
+width: 419px;
+height: 70px;
+left: 320px;
+top: 228px;
+
+font-family: 'IM FELL Great Primer SC';
+font-style: normal;
+font-weight: 400;
+font-size: 48px;
+line-height: 59px;
+display: flex;
+align-items: center;
+text-align: center;
+letter-spacing: 0.095em;
+
+color: #000000;
+
+
+
+/* cup group */
+
+position: absolute;
+width: 60.06px;
+height: 37px;
+left: 499px;
+top: 156px;
+
+
+
+/* Ellipse 2 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 54.68px;
+height: 17.23px;
+left: 499px;
+top: 175.77px;
+
+border: 1px solid #000000;
+
+
+/* Line 1 */
+
+position: absolute;
+width: 44.96px;
+height: 26.79px;
+left: 503.86px;
+top: 159.19px;
+
+border: 1px solid #000000;
+border-radius: 44px;
+
+
+/* Line 2 */
+
+position: absolute;
+width: 15.19px;
+height: 11.23px;
+left: 544.32px;
+top: 158.85px;
+
+border: 1px solid #000000;
+transform: matrix(-0.26, 0.96, -0.96, -0.29, 0, 0);
+
+
+/* Ellipse 3 */
+
+position: absolute;
+width: 40.1px;
+height: 25.52px;
+left: 506.29px;
+top: 156px;
+
+/* primary color */
+background: #FF902B;
+
+
+/* Cup Color */
+
+position: relative;
+width: 300px;
+height: 300px;
+
+background: #1D1D1D;
+
+
+/* Rectangle 30 */
+
+position: absolute;
+width: 1px;
+height: 101px;
+
+background: #D9D9D9;
+
+
+/*  Pro Display XDR Front View Mockup */
+
+position: relative;
+width: 1024px;
+height: 851px;
+
+
+
+/* shadow */
+
+position: absolute;
+width: 1024px;
+height: 851px;
+left: 0px;
+top: 0px;
+
+background: url(.png);
+opacity: 0.7;
+
+
+/* main */
+
+position: absolute;
+width: 1024px;
+height: 851px;
+left: 0px;
+top: 0px;
+
+background: url(.png);
+
+
+/*  Pro Display XDR Front View Mockup label */
+
+position: absolute;
+width: 1001px;
+height: 564.75px;
+left: 10px;
+top: 10.5px;
+
+background: url(.png);
+mix-blend-mode: normal;
+
+
+/*  Pro Display XDR Front View Mockup label */
+
+position: relative;
+width: 1920px;
+height: 1164px;
+
+background: url(1 (14).png), linear-gradient(271.28deg, #A26225 1.09%, #FCD9A7 84.35%);
+
+
+/* MacBook Pro 16 inch Right View Mockup */
+
+position: relative;
+width: 1022.5px;
+height: 632px;
+
+
+
+/* shadow */
+
+position: absolute;
+width: 1022.5px;
+height: 632px;
+left: 0px;
+top: 0px;
+
+background: url(.png);
+opacity: 0.7;
+
+
+/* main */
+
+position: absolute;
+width: 1022.5px;
+height: 632px;
+left: 0px;
+top: 0px;
+
+background: url(.png);
+
+
+/* MacBook Pro 16 inch Right View Mockup label */
+
+position: absolute;
+width: 691px;
+height: 522.25px;
+left: 12.5px;
+top: 10px;
+
+background: url(.png);
+mix-blend-mode: normal;
+
+
+/* MacBook Pro 16 inch Right View Mockup label */
+
+position: relative;
+width: 1728px;
+height: 1117px;
+
+background: url(1 (2).png);
+
+
+/* Rectangle 33 */
+
+position: absolute;
+width: 150px;
+height: 150px;
+
+background: #281914;
+border-radius: 10px;
+
+
+/* Rectangle 34 */
+
+position: absolute;
+width: 150px;
+height: 150px;
+
+background: #2F2105;
+border-radius: 10px;
+
+
+/* Rectangle 35 */
+
+position: absolute;
+width: 150px;
+height: 150px;
+
+background: #AA6B2F;
+border-radius: 10px;
+
+
+/* Rectangle 36 */
+
+position: absolute;
+width: 150px;
+height: 150px;
+
+background: #FCD9A7;
+border-radius: 10px;
+
+
+/* Rectangle 37 */
+
+position: absolute;
+width: 150px;
+height: 150px;
+
+background: #FFFFFF;
+border-radius: 10px;
+
+
+/* Rectangle 38 */
+
+position: absolute;
+width: 150px;
+height: 150px;
+
+background: #5C4035;
+border-radius: 10px;
+
+
+/* Rectangle 39 */
+
+position: absolute;
+width: 150px;
+height: 150px;
+
+background: #CE9466;
+border-radius: 10px;
+
+
+/* Rectangle 40 */
+
+position: absolute;
+width: 150px;
+height: 150px;
+
+background: #ECECEC;
+border-radius: 10px;
+
+
+/* Rectangle 41 */
+
+position: absolute;
+width: 150px;
+height: 150px;
+
+background: #FF902B;
+border-radius: 10px;
+
+
+/* Rectangle 42 */
+
+position: absolute;
+width: 150px;
+height: 150px;
+
+background: #000000;
+border-radius: 10px;
+
+
+/* image 1 */
+
+position: absolute;
+width: 736px;
+height: 736px;
+
+background: url(image.png);
+
+
+/* Frame 4 */
+
+position: relative;
+width: 1362px;
+height: 462px;
+
+
+
+/* Rectangle 30 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 1362px;
+height: 462px;
+left: 0px;
+top: 0px;
+
+background: #FFFFFF;
+border: 1px solid #000000;
+
+
+/* Rectangle 2 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 112px;
+height: 183px;
+left: 345px;
+top: 140px;
+
+/* primary color */
+background: #FF902B;
+border: 5px solid #000000;
+
+
+/* Rectangle 3 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 112px;
+height: 183px;
+left: 457px;
+top: 140px;
+
+/* coffee color */
+background: #2F2105;
+border: 5px solid #000000;
+
+
+/* Rectangle 4 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 112px;
+height: 183px;
+left: 569px;
+top: 140px;
+
+background: #000000;
+border: 5px solid #000000;
+
+
+/* Rectangle 5 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 112px;
+height: 183px;
+left: 681px;
+top: 140px;
+
+background: #D9D9D9;
+border: 5px solid #000000;
+
+
+/* Rectangle 7 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 112px;
+height: 183px;
+left: 793px;
+top: 140px;
+
+background: #1D1D1D;
+border: 5px solid #000000;
+
+
+/* section_title */
+
+position: absolute;
+width: 313px;
+height: 62.22px;
+
+
+
+/* Heading 1 */
+
+position: absolute;
+width: 313px;
+height: 62.22px;
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 600;
+font-size: 32px;
+line-height: 48px;
+display: flex;
+align-items: center;
+letter-spacing: 0.04em;
+
+/* primary color */
+color: #FF902B;
+
+
+
+/* Rectangle 7 */
+
+position: absolute;
+width: 43px;
+height: 4.61px;
+
+/* Primary */
+background: #FF912B;
+border-radius: 12px;
+
+
+/* BTN */
+
+position: relative;
+width: 270px;
+height: 56px;
+
+
+
+/* CARD BTN */
+
+position: absolute;
+width: 270px;
+height: 56px;
+left: 0px;
+top: 8px;
+
+
+
+/* Rectangle 22 */
+
+position: absolute;
+width: 270px;
+height: 56px;
+left: 0px;
+top: 8px;
+
+background: #000000;
+border-radius: 12px;
+
+
+/* Button */
+
+position: absolute;
+width: 270px;
+height: 55px;
+left: 0px;
+top: 9px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 29px;
+display: flex;
+align-items: center;
+text-align: center;
+
+color: #FFFFFF;
+
+
+
+/* cup group */
+
+position: absolute;
+width: 60.06px;
+height: 37px;
+
+
+
+/* Ellipse 2 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 54.68px;
+height: 17.23px;
+
+border: 1px solid #000000;
+
+
+/* Line 1 */
+
+position: absolute;
+width: 44.96px;
+height: 26.79px;
+
+border: 1px solid #000000;
+border-radius: 44px;
+
+
+/* Line 2 */
+
+position: absolute;
+width: 15.19px;
+height: 11.23px;
+
+border: 1px solid #000000;
+transform: matrix(-0.26, 0.96, -0.96, -0.29, 0, 0);
+
+
+/* Ellipse 3 */
+
+position: absolute;
+width: 40.1px;
+height: 25.52px;
+
+/* primary color */
+background: #FF902B;
+
+
+/* icons_cart */
+
+position: relative;
+width: 32px;
+height: 32px;
+
+
+
+/* Group */
+
+position: absolute;
+left: 8.33%;
+right: 13.38%;
+top: 12.5%;
+bottom: 12.5%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 20.83%;
+right: 13.38%;
+top: 29.17%;
+bottom: 29.17%;
+
+border: 2px solid #1D1D1D;
+
+
+/* Vector */
+
+position: absolute;
+left: 8.33%;
+right: 25%;
+top: 12.5%;
+bottom: 12.5%;
+
+border: 2px solid #1D1D1D;
+
+
+/* Ellipse 4 */
+
+box-sizing: border-box;
+
+position: absolute;
+left: 68.75%;
+right: 0%;
+top: 12.5%;
+bottom: 56.25%;
+
+/* Primary */
+background: #FF912B;
+border: 1px solid #FFFFFF;
+
+
+/* brandico:twitter-bird */
+
+position: relative;
+width: 40px;
+height: 40px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+background: #1D1D1D;
+
+
+/* brandico:facebook */
+
+position: relative;
+width: 40px;
+height: 40px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+background: #1D1D1D;
+
+
+/* logos:instagram-icon */
+
+position: relative;
+width: 40px;
+height: 40px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+background: #1D1D1D;
+
+
+/* Pharagraph */
+
+position: absolute;
+width: 399px;
+height: 68px;
+
+font-family: 'IM FELL Double Pica';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 23px;
+display: flex;
+align-items: flex-end;
+letter-spacing: 0.135em;
+
+color: #000000;
+
