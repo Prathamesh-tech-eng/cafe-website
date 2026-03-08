@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sweet Cafe — Premium handcrafted coffee, artisan pastries, and a warm atmosphere. Discover your perfect brew." />
+  <title>Sweet Cafe | Premium Coffee Experience</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== LOADING SCREEN ===== -->
+  <div class="loader" aria-label="Loading">
+    <svg class="loader__cup" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M12 20h32v24c0 6.627-5.373 12-12 12H24c-6.627 0-12-5.373-12-12V20z" fill="#D4A35A"/>
+      <path d="M44 26h6a6 6 0 010 12h-6" stroke="#D4A35A" stroke-width="2" fill="none"/>
+      <path d="M22 12c0-4 4-4 4 0s4 4 4 0-4-4-4 0" stroke="#D4A35A" stroke-width="2" fill="none" opacity=".6"/>
+      <path d="M30 10c0-4 4-4 4 0s4 4 4 0-4-4-4 0" stroke="#D4A35A" stroke-width="2" fill="none" opacity=".4"/>
+    </svg>
+    <span class="loader__text">Brewing&#8230;</span>
+  </div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <a href="#" class="navbar__logo">
+      <span class="navbar__logo-icon">
+        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 20h32v24c0 6.627-5.373 12-12 12H24c-6.627 0-12-5.373-12-12V20z" fill="#D4A35A"/>
+          <path d="M44 26h6a6 6 0 010 12h-6" stroke="#D4A35A" stroke-width="2" fill="none"/>
+          <path d="M22 12c0-4 4-4 4 0s4 4 4 0-4-4-4 0" stroke="#D4A35A" stroke-width="2" fill="none" opacity=".6"/>
+          <path d="M30 10c0-4 4-4 4 0s4 4 4 0-4-4-4 0" stroke="#D4A35A" stroke-width="2" fill="none" opacity=".4"/>
+        </svg>
+      </span>
+      <span class="navbar__logo-text">Sweet Cafe</span>
+    </a>
+
+    <div class="navbar__links">
+      <a href="#drinks" class="navbar__link">Drinks</a>
+      <a href="#about" class="navbar__link">About</a>
+      <a href="#food" class="navbar__link">Food</a>
+      <a href="#feedback" class="navbar__link">Reviews</a>
+      <a href="#contact" class="navbar__link">Contact</a>
+    </div>
+
+    <div class="navbar__actions">
+      <input type="text" class="navbar__search" placeholder="Search menu&#8230;" aria-label="Search" />
+      <button class="navbar__cart" aria-label="Shopping cart">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
+          <path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/>
+        </svg>
+        <span class="navbar__cart-badge">3</span>
+      </button>
+    </div>
+
+    <button class="navbar__hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile drawer -->
+  <div class="navbar__mobile-drawer">
+    <a href="#drinks" class="navbar__link">Drinks</a>
+    <a href="#about" class="navbar__link">About</a>
+    <a href="#food" class="navbar__link">Food</a>
+    <a href="#feedback" class="navbar__link">Reviews</a>
+    <a href="#contact" class="navbar__link">Contact</a>
+    <input type="text" class="navbar__search" placeholder="Search menu&#8230;" aria-label="Search" />
+  </div>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="hero">
+    <!-- Floating coffee beans -->
+    <div class="hero__bean hero__bean--1"></div>
+    <div class="hero__bean hero__bean--2"></div>
+    <div class="hero__bean hero__bean--3"></div>
+    <div class="hero__bean hero__bean--4"></div>
+    <div class="hero__bean hero__bean--5"></div>
+    <div class="hero__bean hero__bean--6"></div>
+
+    <div class="hero__container">
+      <div class="hero__content">
+        <p class="hero__tagline">Freshly Roasted &amp; Brewed</p>
+        <h1 class="hero__title">We Provide the Best <em>Coffee</em> For You</h1>
+        <p class="hero__subtitle">Start your morning with a rich, smooth cup crafted from ethically sourced beans &#8212; roasted in small batches for peak flavour.</p>
+        <a href="#drinks" class="hero__cta">Order Now &#8594;</a>
+
+        <div class="hero__social">
+          <a href="#" class="hero__social-link" aria-label="Facebook">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+          </a>
+          <a href="#" class="hero__social-link" aria-label="Twitter">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
+          </a>
+          <a href="#" class="hero__social-link" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+        </div>
+
+        <div class="hero__dots">
+          <div class="hero__dot active"></div>
+          <div class="hero__dot"></div>
+          <div class="hero__dot"></div>
+        </div>
+      </div>
+
+      <div class="hero__visual">
+        <img src="assets/cup.png" alt="Signature Sweet Cafe coffee cup" class="hero__cup-img" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DRINKS SECTION ===== -->
+  <section class="section section--cream" id="drinks">
+    <div class="section__container">
+      <p class="section__label animate-on-scroll">Our Menu</p>
+      <h2 class="section__heading animate-on-scroll">Choose Your Coffee</h2>
+
+      <div class="product-grid">
+        <!-- Card 1 -->
+        <div class="product-card animate-on-scroll">
+          <div class="product-card__img-wrapper">
+            <span class="product-card__badge">Popular</span>
+            <img src="assets/Paper Cup Mockup.png" alt="Choco Coffee" class="product-card__img" />
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__name">Choco Coffee</h3>
+            <p class="product-card__price">$4.99</p>
+            <button class="product-card__btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
+              Add to Cart
+            </button>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="product-card animate-on-scroll">
+          <div class="product-card__img-wrapper">
+            <img src="assets/Paper Cup Mockup 2.png" alt="Espresso" class="product-card__img" />
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__name">Espresso</h3>
+            <p class="product-card__price">$3.49</p>
+            <button class="product-card__btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
+              Add to Cart
+            </button>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="product-card animate-on-scroll">
+          <div class="product-card__img-wrapper">
+            <span class="product-card__badge">New</span>
+            <img src="assets/Paper Cup Mockup with Sleeves.png" alt="Caffe Americano" class="product-card__img" />
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__name">Caffe Americano</h3>
+            <p class="product-card__price">$3.99</p>
+            <button class="product-card__btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
+              Add to Cart
+            </button>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="product-card animate-on-scroll">
+          <div class="product-card__img-wrapper">
+            <img src="assets/Paper Cup Mockup with Sleeves-1.png" alt="Caffe Latte" class="product-card__img" />
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__name">Caffe Latte</h3>
+            <p class="product-card__price">$4.49</p>
+            <button class="product-card__btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
+              Add to Cart
+            </button>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="product-card animate-on-scroll">
+          <div class="product-card__img-wrapper">
+            <span class="product-card__badge">Best Seller</span>
+            <img src="assets/pc.png" alt="Caffe Mocha" class="product-card__img" />
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__name">Caffe Mocha</h3>
+            <p class="product-card__price">$5.29</p>
+            <button class="product-card__btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
+              Add to Cart
+            </button>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="product-card animate-on-scroll">
+          <div class="product-card__img-wrapper">
+            <img src="assets/image.png" alt="Caramel Macchiato" class="product-card__img" />
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__name">Caramel Macchiato</h3>
+            <p class="product-card__price">$5.49</p>
+            <button class="product-card__btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
+              Add to Cart
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ZIGZAG DIVIDER (cream to brown) ===== -->
+  <svg class="zigzag-divider zigzag-divider--top" viewBox="0 0 1200 50" preserveAspectRatio="none">
+    <polygon points="0,50 1200,50 1200,0" fill="#8B5E3C"/>
+    <polygon points="0,50 0,20 600,50" fill="#8B5E3C" opacity=".6"/>
+  </svg>
+
+  <!-- ===== ABOUT US ===== -->
+  <section class="about" id="about">
+    <div class="about__container">
+      <div class="about__content animate-left">
+        <p class="about__label">About Us</p>
+        <h2 class="about__heading">We Provide Quality Coffee &amp; a Warm Atmosphere</h2>
+        <p class="about__text">Founded in 2012, Sweet Cafe started as a tiny corner shop with one espresso machine and a dream. Today we serve thousands of cups daily &#8212; every single one hand-crafted from ethically sourced, single-origin beans roasted in our own micro-roastery.</p>
+
+        <div class="about__stats">
+          <div class="about__stat">
+            <div class="about__stat-number" data-count="12" data-suffix="+">0+</div>
+            <div class="about__stat-label">Years</div>
+          </div>
+          <div class="about__stat">
+            <div class="about__stat-number" data-count="50" data-suffix="K+">0K+</div>
+            <div class="about__stat-label">Cups Served</div>
+          </div>
+          <div class="about__stat">
+            <div class="about__stat-number" data-count="15" data-suffix="">0</div>
+            <div class="about__stat-label">Awards</div>
+          </div>
+        </div>
+
+        <a href="#contact" class="about__cta">Learn More &#8594;</a>
+      </div>
+
+      <div class="about__image-wrapper animate-right">
+        <img src="assets/spilled.png" alt="Coffee beans and a cup of fresh coffee" class="about__image" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ZIGZAG DIVIDER (brown to cream) ===== -->
+  <svg class="zigzag-divider zigzag-divider--bottom" viewBox="0 0 1200 50" preserveAspectRatio="none">
+    <polygon points="0,0 1200,0 0,50" fill="#8B5E3C"/>
+    <polygon points="1200,0 1200,30 600,0" fill="#8B5E3C" opacity=".6"/>
+  </svg>
+
+  <!-- ===== FOOD SECTION ===== -->
+  <section class="section section--cream" id="food">
+    <div class="section__container">
+      <p class="section__label animate-on-scroll">Pair It Up</p>
+      <h2 class="section__heading animate-on-scroll">Freshly Baked &amp; Brewed</h2>
+
+      <div class="product-grid">
+        <div class="product-card animate-on-scroll">
+          <div class="product-card__img-wrapper">
+            <img src="assets/Frame 4.png" alt="Artisan Sandwich" class="product-card__img" />
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__name">Artisan Sandwich</h3>
+            <p class="product-card__price">$6.99</p>
+            <button class="product-card__btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
+              Add to Cart
+            </button>
+          </div>
+        </div>
+
+        <div class="product-card animate-on-scroll">
+          <div class="product-card__img-wrapper">
+            <span class="product-card__badge">Popular</span>
+            <img src="assets/cover.png" alt="Classic Tea" class="product-card__img" />
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__name">Classic Tea</h3>
+            <p class="product-card__price">$2.99</p>
+            <button class="product-card__btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
+              Add to Cart
+            </button>
+          </div>
+        </div>
+
+        <div class="product-card animate-on-scroll">
+          <div class="product-card__img-wrapper">
+            <img src="assets/spreaded beans.png" alt="Green Tea" class="product-card__img" />
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__name">Green Tea</h3>
+            <p class="product-card__price">$3.49</p>
+            <button class="product-card__btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
+              Add to Cart
+            </button>
+          </div>
+        </div>
+
+        <div class="product-card animate-on-scroll">
+          <div class="product-card__img-wrapper">
+            <span class="product-card__badge">New</span>
+            <img src="assets/beans.png" alt="Matcha Latte" class="product-card__img" />
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__name">Matcha Latte</h3>
+            <p class="product-card__price">$4.79</p>
+            <button class="product-card__btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
+              Add to Cart
+            </button>
+          </div>
+        </div>
+
+        <div class="product-card animate-on-scroll">
+          <div class="product-card__img-wrapper">
+            <img src="assets/bg_img_hero.png" alt="Fluffy Pancake" class="product-card__img" />
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__name">Fluffy Pancake</h3>
+            <p class="product-card__price">$5.99</p>
+            <button class="product-card__btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
+              Add to Cart
+            </button>
+          </div>
+        </div>
+
+        <div class="product-card animate-on-scroll">
+          <div class="product-card__img-wrapper">
+            <img src="assets/person.jpg" alt="Cupcake" class="product-card__img" />
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__name">Cupcake</h3>
+            <p class="product-card__price">$3.99</p>
+            <button class="product-card__btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
+              Add to Cart
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ZIGZAG DIVIDER (cream to brown) ===== -->
+  <svg class="zigzag-divider zigzag-divider--top" viewBox="0 0 1200 50" preserveAspectRatio="none">
+    <polygon points="0,50 1200,50 1200,0" fill="#8B5E3C"/>
+    <polygon points="0,50 0,20 600,50" fill="#8B5E3C" opacity=".6"/>
+  </svg>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="feedback" id="feedback">
+    <div class="feedback__container">
+      <p class="feedback__label">Testimonials</p>
+      <h2 class="feedback__heading">What Our Customers Say</h2>
+
+      <div class="feedback__carousel">
+        <div class="feedback__track">
+          <!-- Slide 1 -->
+          <div class="feedback__slide">
+            <div class="testimonial-card">
+              <img src="https://i.pravatar.cc/150?img=32" alt="Sarah M." class="testimonial-card__photo" />
+              <h4 class="testimonial-card__name">Sarah M.</h4>
+              <p class="testimonial-card__role">Coffee Enthusiast</p>
+              <div class="testimonial-card__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="testimonial-card__quote">The best latte I have ever had! The atmosphere is so warm and inviting &#8212; I come here every single morning before work.</p>
+            </div>
+          </div>
+          <!-- Slide 2 -->
+          <div class="feedback__slide">
+            <div class="testimonial-card">
+              <img src="https://i.pravatar.cc/150?img=12" alt="James R." class="testimonial-card__photo" />
+              <h4 class="testimonial-card__name">James R.</h4>
+              <p class="testimonial-card__role">Freelance Designer</p>
+              <div class="testimonial-card__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="testimonial-card__quote">My go-to workspace. The Wi-Fi is fast, the espresso is incredible, and the pastries are always fresh. 10/10.</p>
+            </div>
+          </div>
+          <!-- Slide 3 -->
+          <div class="feedback__slide">
+            <div class="testimonial-card">
+              <img src="https://i.pravatar.cc/150?img=47" alt="Amira K." class="testimonial-card__photo" />
+              <h4 class="testimonial-card__name">Amira K.</h4>
+              <p class="testimonial-card__role">Food Blogger</p>
+              <div class="testimonial-card__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="testimonial-card__quote">From their matcha latte to the fluffy pancakes &#8212; everything is crafted with love. A must-visit for any coffee lover.</p>
+            </div>
+          </div>
+          <!-- Slide 4 -->
+          <div class="feedback__slide">
+            <div class="testimonial-card">
+              <img src="https://i.pravatar.cc/150?img=60" alt="Daniel P." class="testimonial-card__photo" />
+              <h4 class="testimonial-card__name">Daniel P.</h4>
+              <p class="testimonial-card__role">Marketing Manager</p>
+              <div class="testimonial-card__stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
+              <p class="testimonial-card__quote">Our team loves hosting brainstorm sessions here. Great coffee, even greater vibes. Highly recommended!</p>
+            </div>
+          </div>
+          <!-- Slide 5 -->
+          <div class="feedback__slide">
+            <div class="testimonial-card">
+              <img src="https://i.pravatar.cc/150?img=25" alt="Lisa W." class="testimonial-card__photo" />
+              <h4 class="testimonial-card__name">Lisa W.</h4>
+              <p class="testimonial-card__role">University Student</p>
+              <div class="testimonial-card__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="testimonial-card__quote">Affordable, delicious, and cozy. I practically live here during exam season. The caramel macchiato is heavenly!</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="feedback__dots">
+        <button class="feedback__dot active" aria-label="Slide 1"></button>
+        <button class="feedback__dot" aria-label="Slide 2"></button>
+        <button class="feedback__dot" aria-label="Slide 3"></button>
+        <button class="feedback__dot" aria-label="Slide 4"></button>
+        <button class="feedback__dot" aria-label="Slide 5"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER / NEWSLETTER ===== -->
+  <footer class="footer" id="contact">
+    <div class="footer__container">
+      <h2 class="footer__heading animate-on-scroll">Subscribe to Get the Latest News</h2>
+      <p class="footer__subtitle animate-on-scroll">Exclusive deals, new roasts, and behind-the-scenes stories &#8212; delivered to your inbox.</p>
+
+      <form class="footer__form animate-on-scroll" novalidate>
+        <input type="email" class="footer__input" placeholder="your@email.com" aria-label="Email address" required />
+        <button type="submit" class="footer__btn">Subscribe</button>
+      </form>
+
+      <div class="footer__divider"></div>
+
+      <div class="footer__links">
+        <a href="#" class="footer__link">Privacy Policy</a>
+        <a href="#" class="footer__link">Terms of Service</a>
+        <a href="#" class="footer__link">Careers</a>
+        <a href="#" class="footer__link">Contact</a>
+      </div>
+
+      <p class="footer__copy">&copy; 2025 Sweet Cafe. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ===== BACK TO TOP ===== -->
+  <button class="back-to-top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="18 15 12 9 6 15"/>
+    </svg>
+  </button>
+
+  <!-- Main JS -->
+  <script src="script.js"></script>
+</body>
+</html>
